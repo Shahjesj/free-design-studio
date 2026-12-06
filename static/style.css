@@ -1,0 +1,31 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f172a;color:#e2e8f0;height:100vh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:#1e293b;border-bottom:1px solid #334155}
+.logo span{color:#94a3b8;font-size:13px;margin-left:8px}
+button,select,input[type=text]{background:#334155;color:#e2e8f0;border:1px solid #475569;border-radius:8px;padding:8px 12px;font-size:14px;cursor:pointer}
+button:hover{background:#475569}
+button.primary{background:#f59e0b;color:#111827;border-color:#f59e0b;font-weight:700}
+button.danger{background:#7f1d1d;border-color:#991b1b}
+main{flex:1;display:flex;min-height:0}
+aside{width:260px;background:#1e293b;padding:14px;overflow-y:auto;flex-shrink:0}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#94a3b8;margin:18px 0 8px}
+aside h2:first-child{margin-top:0}
+#templates{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tpl{background:#334155;border:1px solid #475569;border-radius:8px;padding:10px;cursor:pointer;text-align:left}
+.tpl b{display:block;font-size:13px}
+.tpl small{color:#94a3b8}
+.tpl:hover{border-color:#f59e0b}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.upload{display:block;background:#0ea5e9;color:#fff;text-align:center;border-radius:8px;padding:10px;margin-top:8px;cursor:pointer}
+#bgBtn{width:100%;margin-top:8px}
+.hint{color:#94a3b8;font-size:12px;line-height:1.5;margin-top:8px}
+#stage-wrap{flex:1;display:flex;flex-direction:column;align-items:center;overflow:auto;padding:12px;background:#0b1220}
+#stage-bar{margin-bottom:10px;color:#94a3b8;font-size:14px}
+#canvas{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5);max-width:100%;max-height:calc(100vh - 160px);cursor:grab}
+#right label{display:block;margin:8px 0;font-size:13px;color:#cbd5e1}
+#right input[type=text],#right input[type=color],#right select{width:100%;margin-top:4px}
+#right input[type=color]{height:36px;padding:2px}
+#props textarea{width:100%;min-height:70px;background:#0f172a;color:#e2e8f0;border:1px solid #475569;border-radius:8px;padding:8px;font-size:14px}
+#saved .tpl{width:100%;margin-bottom:6px}
+#presetSel{width:100%}
+#resizeBtn,#newBtn,#dupBtn,#delBtn{width:100%;margin-top:8px}

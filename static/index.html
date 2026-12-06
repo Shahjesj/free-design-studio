@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Design Studio — free design tool</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">🎨 <strong>Free Design Studio</strong> <span>free forever · no account</span></div>
+  <div class="actions">
+    <button id="undoBtn" title="Undo (Ctrl+Z)">↩ Undo</button>
+    <button id="redoBtn" title="Redo (Ctrl+Shift+Z)">↪ Redo</button>
+    <button id="saveBtn">💾 Save</button>
+    <select id="exportFmt"><option value="png">PNG</option><option value="jpg">JPG</option><option value="pdf">PDF</option></select>
+    <button id="exportBtn" class="primary">⬇ Export</button>
+  </div>
+</header>
+<main>
+  <aside id="left">
+    <h2>Templates</h2>
+    <div id="templates"></div>
+    <h2>Add</h2>
+    <div class="add-grid">
+      <button data-add="text">T Text</button>
+      <button data-add="rect">▭ Shape</button>
+      <button data-add="ellipse">● Circle</button>
+      <button data-add="line">― Line</button>
+    </div>
+    <label class="upload">🖼 Upload image
+      <input type="file" id="imgUpload" accept="image/*" hidden>
+    </label>
+    <button id="bgBtn">✂ Remove background</button>
+    <p class="hint" id="bgHint"></p>
+    <h2>Size</h2>
+    <select id="presetSel">
+      <option value="1080x1080">Social post 1080×1080</option>
+      <option value="1080x1350">Poster 1080×1350</option>
+      <option value="1920x1080">Slide 1920×1080</option>
+      <option value="1200x628">Banner 1200×628</option>
+      <option value="A4">Resume A4</option>
+    </select>
+    <button id="resizeBtn">Resize design</button>
+    <h2>My designs</h2>
+    <div id="saved"></div>
+  </aside>
+  <section id="stage-wrap">
+    <div id="stage-bar"><span id="designName">Untitled design</span> · <span id="designSize"></span></div>
+    <canvas id="canvas" width="1080" height="1080"></canvas>
+    <p class="hint">Click an element to select it · drag to move · drag the corner handle to resize · double-click text to edit it</p>
+  </section>
+  <aside id="right">
+    <h2>Properties</h2>
+    <div id="props"><p class="hint">Select an element to edit it.</p></div>
+    <h2>Canvas</h2>
+    <label>Background <input type="color" id="bgColor" value="#ffffff"></label>
+    <label>Design name <input type="text" id="nameInput" value="Untitled design"></label>
+    <button id="newBtn">＋ New blank design</button>
+    <button id="dupBtn">⧉ Duplicate selected</button>
+    <button id="delBtn" class="danger">🗑 Delete selected</button>
+    <p class="hint">Free Design Studio — not affiliated with Canva. Your designs are saved locally on this computer.</p>
+  </aside>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
